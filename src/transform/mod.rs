@@ -250,6 +250,7 @@ transforms!(
     delete_useless_enums::DeleteUselessEnums,
     delete_fields::DeleteFields,
     delete_fieldsets::DeleteFieldsets,
+    delete_interrupts::DeleteInterrupts,
     delete_peripherals::DeletePeripherals,
     delete_registers::DeleteRegisters,
     expand_extends::ExpandExtends,
